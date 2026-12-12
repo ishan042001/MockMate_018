@@ -457,23 +457,8 @@ git push origin feature/AmazingFeature
 
 ---
 
-## 📄 License
 
-Distributed under the **MIT License**. See `LICENSE` for more information.
 
----
-
-## 👤 Author
-
-**Sarthak Dev**
-
-| Platform | Link |
-|----------|------|
-| 🐙 **GitHub** | [@iam-sarthakdev](https://github.com/iam-sarthakdev) |
-| 💼 **LinkedIn** | [Sarthak Kanoi](https://www.linkedin.com/in/sarthak-kanoi-b49475362/) |
-| 📧 **Email** | sarthak1712005@gmail.com |
-
----
 
 ## 🙏 Acknowledgments
 
@@ -491,8 +476,5 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 **Transform your interview preparation with voice-first AI practice.**
 
-Made with ❤️ by [Sarthak Dev](https://github.com/iam-sarthakdev)
-
-[🎯 Try Live Demo](https://mockmateai-eight.vercel.app/landingPage) | [📂 View Repository](https://github.com/iam-sarthakdev/MockMate-AI)
 
 </div>
