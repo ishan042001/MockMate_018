@@ -27,9 +27,8 @@
 - [Getting Started](#-getting-started)
 - [Environment Configuration](#-environment-configuration)
 - [Screenshots](#-screenshots)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Author](#-author)
+
+
 
 ---
 
@@ -430,25 +429,7 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! 
-
-```bash
-# 1. Fork the Project
-gh repo fork iam-sarthakdev/MockMate-AI
-
-# 2. Create Feature Branch
-git checkout -b feature/AmazingFeature
-
-# 3. Commit Changes
-git commit -m 'Add some AmazingFeature'
-
-# 4. Push to Branch
-git push origin feature/AmazingFeature
-
-# 5. Open Pull Request
-```
 
 ### Development Guidelines
 - Use **TypeScript** with strict typing
